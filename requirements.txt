@@ -1,0 +1,14 @@
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn==1.10.0
+streamlit
+plotly
+joblib
+pytest
+ipykernel
+nbclient
+nbformat
+jupyterlab
+threadpoolctl
